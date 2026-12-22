@@ -1,0 +1,45 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+<header>
+  <img src="icons/logo.svg" alt="">
+  <div><h1>AI Block</h1><p>Free AI Media blocker · <span id="version"></span></p></div>
+  <button id="info" title="About" aria-label="About" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.500"/><path d="M12 11v6M12 7.500v0"/></svg>
+  </button>
+</header>
+<nav id="about" hidden>
+  <p class="card">Made by <b>Md Mydul Islam</b></p>
+  <div class="card links">
+    <a data-page="#about">About</a><a data-page="">Website</a><a data-page="#privacy">Privacy Policy</a>
+    <a data-page="#terms">Terms &amp; Conditions</a><a data-page="#imprint">Imprint</a><a data-page="#licenses">Software Licenses</a>
+  </div>
+</nav>
+<main>
+  <label class="card row">
+    <span><b>Protection</b><em id="status"></em></span>
+    <input type="checkbox" id="enabled" role="switch">
+  </label>
+  <section class="card stats">
+    <strong id="total">0</strong>
+    <p>AI items blocked since you opened the browser</p>
+    <div class="split"><span><b id="images">0</b> images</span><span><b id="videos">0</b> videos</span></div>
+  </section>
+  <section class="card list">
+    <h2>Sites</h2>
+    <label class="row">YouTube<input type="checkbox" role="switch" data-site="youtube"></label>
+    <label class="row">Facebook<input type="checkbox" role="switch" data-site="facebook"></label>
+    <label class="row">TikTok<input type="checkbox" role="switch" data-site="tiktok"></label>
+    <label class="row">Instagram<input type="checkbox" role="switch" data-site="instagram"></label>
+    <label class="row">All other websites<input type="checkbox" role="switch" data-site="other"></label>
+  </section>
+  <section class="card list">
+    <h2>Options</h2>
+    <label class="row">Blocked items<select id="mode"><option value="blur">Blur</option><option value="cover">Black out</option></select></label>
+    <label class="row">Use AI hashtags in captions<input type="checkbox" role="switch" id="tags"></label>
+  </section>
+  <section class="card list" id="accounts" hidden><h2>Your accounts list</h2></section>
+  <p class="tip">Double-click a blocked item to show it. Right-click to report a mistake or block an account.</p>
+  <button id="clear">Reset my blocked and "not AI" items</button>
+</main>
+<script src="popup.js"></script>

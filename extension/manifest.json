@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "AI Block - Free AI Media blocker",
+  "version": "2.1.0",
+  "author": "Md Mydul Islam",
+  "homepage_url": "https://www.mydul.me/AIMediaBlock/",
+  "description": "Blocks images and videos that show evidence of being AI generated.",
+  "permissions": ["storage", "contextMenus"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["sites.js", "content.js"],
+    "css": ["content.css"],
+    "run_at": "document_idle",
+    "all_frames": true
+  }],
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "AI Block", "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" } }
+}

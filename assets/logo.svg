@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="r" x1="0" y1="0" x2="0.4" y2="1"><stop stop-color="#fb4b55"/><stop offset="1" stop-color="#b30f24"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".22"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M43 5h42q5 0 8.500 3.500l26 26q3.500 3.500 3.500 8.500v42q0 5-3.500 8.500l-26 26q-3.500 3.500-8.500 3.500H43q-5 0-8.500-3.500l-26-26Q5 90 5 85V43q0-5 3.500-8.500l26-26Q38 5 43 5z" fill="url(#r)" stroke="#7f0a1a" stroke-width="3"/>
+  <path d="M44.500 14h39q2.500 0 4.200 1.700l24.600 24.600q1.700 1.700 1.700 4.200v39q0 2.500-1.700 4.200l-24.600 24.600q-1.700 1.700-4.200 1.700h-39q-2.500 0-4.200-1.700L15.700 87.700Q14 86 14 83.500v-39q0-2.500 1.700-4.200l24.600-24.600q1.700-1.700 4.200-1.700z" fill="url(#s)" stroke="#fff" stroke-width="4"/>
+  <g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 87 52 42 73 87M40 72h24"/><path d="M95 42v45"/>
+  </g>
+</svg>

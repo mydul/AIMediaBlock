@@ -1,0 +1,17 @@
+[data-aiblock="blur"] { filter: blur(10px) !important; }
+[data-aiblock="cover"] { filter: brightness(0) !important; }
+.aiblock-banner {
+  position: absolute !important; z-index: 100 !important; box-sizing: border-box !important;
+  display: flex !important; flex-direction: column !important; gap: 8px !important;
+  align-items: center !important; justify-content: center !important;
+  pointer-events: none !important; overflow: hidden !important;
+  margin: 0 !important; padding: 8px !important; border: 4px solid #d11 !important;
+}
+.aiblock-banner > * {
+  background: #d11 !important; color: #fff !important; border-radius: 8px !important;
+  font-family: system-ui, sans-serif !important; text-align: center !important;
+}
+.aiblock-banner strong { font-size: 28px !important; line-height: 1.3 !important; padding: 12px 20px !important; }
+.aiblock-banner small { font-size: 13px !important; padding: 3px 10px !important; }
+.aiblock-small strong { font-size: 13px !important; padding: 4px 6px !important; }
+.aiblock-small small { display: none !important; }
