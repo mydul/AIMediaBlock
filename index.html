@@ -7,10 +7,18 @@
 <meta name="description" content="A free browser extension that blurs AI-labelled images and videos on YouTube, Facebook, TikTok and Instagram.">
 <link rel="icon" href="assets/logo.svg">
 <link rel="stylesheet" href="assets/style.css">
+<style>
+nav{flex-wrap:wrap;gap:6px}
+.shots{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin-top:14px}
+.shots figure{margin:0;flex:0 1 280px}
+.shots figure.wide{flex-basis:100%}
+.shots img{display:block;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:12px;box-shadow:0 8px 24px #11182722}
+.shots figcaption{text-align:center;font-size:14px;color:#6b7280;margin-top:8px}
+</style>
 </head>
 <body>
 <nav><a class="brand" href="#top"><img src="assets/logo.svg" alt="">AI Block</a>
-  <span><a href="#about">About</a><a href="#install">Install</a><a href="#privacy">Privacy</a></span></nav>
+  <span><a href="#about">About</a><a href="#screenshots">Screenshots</a><a href="#install">Install</a><a href="#privacy">Privacy</a></span></nav>
 
 <header id="top">
   <img src="assets/logo.svg" alt="AI Block logo">
@@ -32,6 +40,14 @@
 <section id="about"><h2>About</h2>
   <p>AI Block is made by <b>Mydul Islam</b>. It looks for evidence that a picture or video was made with AI: platform labels, creators' hashtags, information inside image files and known AI generator websites.</p>
   <p><b>Limits:</b> it cannot recognise AI media that carries none of these signs, and it can make mistakes. It does not detect AI-written text.</p>
+</section>
+
+<section id="screenshots"><h2>Screenshots</h2>
+  <div class="shots">
+    <figure class="wide"><a href="assets/screenshot-warning.png"><img src="assets/screenshot-warning.png" alt="An ordinary picture next to a blurred picture with the warning This is AI Generated" loading="lazy"></a><figcaption>Demo page: only the picture marked as AI is blurred</figcaption></figure>
+    <figure><a href="assets/screenshot-popup.png"><img src="assets/screenshot-popup.png" alt="AI Block popup with on/off switch, counter and site settings" loading="lazy"></a><figcaption>Switches, counter and settings</figcaption></figure>
+    <figure><a href="assets/screenshot-about.png"><img src="assets/screenshot-about.png" alt="AI Block about menu with links" loading="lazy"></a><figcaption>About menu</figcaption></figure>
+  </div>
 </section>
 
 <section id="install"><h2>Install</h2>
